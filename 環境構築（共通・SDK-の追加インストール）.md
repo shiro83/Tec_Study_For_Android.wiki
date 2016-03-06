@@ -12,7 +12,7 @@
 * Android SDK Tools
 * Android SDK Platform-tools
 * Android SDK Build-tools（最新）
-* Android 5.0(全部)
+* Android 5.1.1
 * Android Support Repository
 * Android Support Library
 * Google Play services
